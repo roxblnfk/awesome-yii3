@@ -62,6 +62,10 @@ Contributions welcome!
 - [yiisoft/csrf] - CSRF protection middleware.
 - [yiisoft/session] - session and flash message middleware.
 
+### Widgets
+
+- [plandalf/yii3-plandalf] - Buy buttons, checkouts in the page and deadline timers for Yii 3 views.
+
 ## Development
 
 - [Buggregator](https://buggregator.dev) - a tool for collecting logs, var-dumps, exceptions, emails, and more for debugging immortal PHP applications.
@@ -100,4 +104,4 @@ Contributions welcome!
 [yiisoft/translator-message-db]: https://github.com/yiisoft/translator-message-db
 [yiisoft/yii-cycle]: https://github.com/yiisoft/yii-cycle
 [yiisoft/rbac-db]: https://github.com/yiisoft/rbac-db
-
+[plandalf/yii3-plandalf]: https://github.com/plandalf/yii3-plandalf
